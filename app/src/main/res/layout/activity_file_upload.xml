@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="12dp" android:background="#3A7FA2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp">
+
+            <Button android:id="@+id/btnMenu" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="☰" android:textColor="#333333" android:textSize="20sp" />
+            <TextView android:id="@+id/tvLogo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="LEEOffice+" android:textColor="#E6007E" android:textSize="22sp" android:textStyle="bold" />
+            <Button android:id="@+id/btnCartTop" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="🛒" android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- שלבים -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="#F0C850"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="1. העלאת קבצים"
+                android:textColor="#222222"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tabEditFiles"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#F2F2F2"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="2. עריכת קבצים"
+                android:textColor="#555555" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. ניתן לבחור שם לקובץ שיודפס:"
+                android:textColor="#222222"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etFileName"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="6dp"
+                android:background="#EAEAEA"
+                android:paddingHorizontal="10dp"
+                android:text="שם קובץ 1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="2. בחירת קבצים להדפסה"
+                android:textColor="#222222"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="*אנו ממליצים לשלוח קבצי PDF לשמירה על איכות ועימוד."
+                android:textColor="#3A7FA2"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnFromDevice"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#3A7FA2"
+                    android:text="מהמכשיר"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnFromDropbox"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#3A7FA2"
+                    android:text="מדרופבוקס\n[בקרוב]"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnDragHere"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.3"
+                    android:backgroundTint="#E6E6E6"
+                    android:text="גרור לכאן"
+                    android:textColor="#333333" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="3. ניתן למיין את סדר הופעתם של הקבצים"
+                android:textColor="#222222"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#F5F5F5"
+                android:padding="10dp"
+                android:text="✓ document.pdf - 08/10/2026"
+                android:textColor="#333333" />
+
+            <Button
+                android:id="@+id/btnContinuePrint"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginVertical="20dp"
+                android:backgroundTint="#F0C850"
+                android:text="המשך"
+                android:textColor="#222222"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

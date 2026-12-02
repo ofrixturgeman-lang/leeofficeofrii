@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="12dp" android:background="#3A7FA2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp">
+
+            <Button android:id="@+id/btnMenu" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="☰" android:textColor="#333333" android:textSize="20sp" />
+            <TextView android:id="@+id/tvLogo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="LEEOffice+" android:textColor="#E6007E" android:textSize="22sp" android:textStyle="bold" />
+            <Button android:id="@+id/btnCartTop" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="🛒" android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- סרגל 3 שלבים -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#F5F5F5" android:orientation="horizontal" android:padding="10dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="1\nגודל" android:textColor="#3A7FA2" android:textStyle="bold" />
+            <TextView android:id="@+id/step2Nav" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="2\nהעלאת קובץ" android:textColor="#999999" />
+            <TextView android:id="@+id/step3Nav" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="3\nפרטים ותשלום" android:textColor="#999999" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvProductTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="בחרו הגדרות עבור הדפסה על פוסטר פוטו סאטן"
+                android:textColor="#222222"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="בחירת גודל:"
+                android:textColor="#444444"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spCustomSize"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="#EFEFEF" />
+
+            <!-- סיכום מחיר -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FCE4EC"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="הדפסות על מוצרים:" android:textColor="#222222" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="מחיר: 22 ₪" android:textColor="#333333" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="משלוח: 0 ₪" android:textColor="#333333" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="סה&quot;כ לתשלום: 22 ₪" android:textColor="#E6007E" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnNextToUpload"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#E6007E"
+                android:text="המשך להעלאת קובץ"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="12dp" android:background="#3A7FA2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp">
+
+            <Button android:id="@+id/btnMenu" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="☰" android:textColor="#333333" android:textSize="20sp" />
+            <TextView android:id="@+id/tvLogo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="LEEOffice+" android:textColor="#E6007E" android:textSize="22sp" android:textStyle="bold" />
+            <Button android:id="@+id/btnCartTop" android:layout_width="44dp" android:layout_height="44dp" android:backgroundTint="#EEEEEE" android:padding="0dp" android:text="🛒" android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="14dp" android:text="ראשי &lt; הדפסות על מוצרים" android:textColor="#3A7FA2" android:textSize="12sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="14dp" android:text="פוסטרים ושלטים" android:textColor="#222222" android:textSize="22sp" android:textStyle="bold" />
+
+        <!-- שורה 1 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="10dp">
+
+            <LinearLayout
+                android:id="@+id/cardPoster"
+                android:layout_width="0dp"
+                android:layout_height="170dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#F4F4F4"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <View android:layout_width="match_parent" android:layout_height="75dp" android:background="#D9E8F0" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="פוסטר פוטו סאטן" android:textColor="#009FE3" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="הדפסה איכותית על נייר פוטו סאטן 240 גרם" android:textColor="#444444" android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardKapa"
+                android:layout_width="0dp"
+                android:layout_height="170dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#F4F4F4"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <View android:layout_width="match_parent" android:layout_height="75dp" android:background="#CCE2EE" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="קאפה" android:textColor="#009FE3" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="עשויה מחומר מוקצף, קשיח וקל משקל (10 מ&quot;מ)" android:textColor="#444444" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- שורה 2 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="10dp">
+
+            <LinearLayout
+                android:id="@+id/cardSticker"
+                android:layout_width="0dp"
+                android:layout_height="170dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#F4F4F4"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <View android:layout_width="match_parent" android:layout_height="75dp" android:background="#F8BBD0" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="מדבקה לבנה - עיגול" android:textColor="#009FE3" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="מדבקות עגולות בהתאמה אישית" android:textColor="#444444" android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardInstablock"
+                android:layout_width="0dp"
+                android:layout_height="170dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#F4F4F4"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <View android:layout_width="match_parent" android:layout_height="75dp" android:background="#E6D5C3" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="אינסטבלוק" android:textColor="#009FE3" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="הדפסה איכותית על בלוק עץ" android:textColor="#444444" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

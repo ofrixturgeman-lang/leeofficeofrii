@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/btnMenuPrints"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:backgroundTint="#3A7FA2"
+        android:text="🖨\nהדפסות"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnMenuCustomPrints"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:backgroundTint="#E6007E"
+        android:text="🖨\nהדפסות +\nבהתאמה אישית"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnMenuOffice"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:backgroundTint="#009FE3"
+        android:text="ציוד משרדי"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnMenuCart"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#F7F7F7"
+        android:gravity="center_vertical|start"
+        android:paddingHorizontal="20dp"
+        android:text="סל הקניות שלי"
+        android:textColor="#333333"
+        android:textSize="16sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DDDDDD" />
+
+    <Button
+        android:id="@+id/btnMenuGps"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#F7F7F7"
+        android:gravity="center_vertical|start"
+        android:paddingHorizontal="20dp"
+        android:text="ניווט לחנות (GPS)"
+        android:textColor="#333333"
+        android:textSize="16sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DDDDDD" />
+
+    <Button
+        android:id="@+id/btnMenuAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#F7F7F7"
+        android:gravity="center_vertical|start"
+        android:paddingHorizontal="20dp"
+        android:text="הגדרות נגישות"
+        android:textColor="#333333"
+        android:textSize="16sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DDDDDD" />
+
+    <Button
+        android:id="@+id/btnMenuClose"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#333333"
+        android:text="חזרה למסך הבית"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+</LinearLayout>

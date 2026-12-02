@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#263238"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="12dp"
+            android:text="תפריט נגישות - enable"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:useDefaultMargins="true">
+
+            <Button android:id="@+id/btnAccClose" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#455A64" android:text="✖\nסגירה" android:textColor="#FFFFFF" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccBlink" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="✋\nביטול הבהובים" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccMono" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="◐\nמונוכרום" android:textColor="#222222" android:textSize="12sp" />
+
+            <Button android:id="@+id/btnAccSepia" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="◩\nספיה" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccContrast" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="◑\nניגודיות גבוהה" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccBlackYellow" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="◧\nשחור צהוב" android:textColor="#222222" android:textSize="12sp" />
+
+            <Button android:id="@+id/btnAccInvert" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="◪\nהיפוך צבעים" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccHeaders" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="A\nהדגשת כותרות" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccLinks" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="🔗\nהדגשת קישורים" android:textColor="#222222" android:textSize="12sp" />
+
+            <Button android:id="@+id/btnAccDesc" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="🖼\nתיאור קבוע" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccFont" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="A\nגופן קריא" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccFontPlus" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="A+\nהגדלת גופן" android:textColor="#222222" android:textSize="12sp" />
+
+            <Button android:id="@+id/btnAccFontMinus" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="A-\nהקטנת גופן" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccZoomIn" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="⛶\nהגדלת מסך" android:textColor="#222222" android:textSize="12sp" />
+            <Button android:id="@+id/btnAccZoomOut" android:layout_width="0dp" android:layout_height="80dp" android:layout_columnWeight="1" android:backgroundTint="#FFFFFF" android:text="⊡\nהקטנת מסך" android:textColor="#222222" android:textSize="12sp" />
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnAccReset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:backgroundTint="#37474F" android:text="איפוס הגדרות" android:textColor="#FFFFFF" android:textSize="11sp" />
+            <Button android:id="@+id/btnAccStatement" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="6dp" android:layout_weight="1" android:backgroundTint="#37474F" android:text="הצהרת נגישות" android:textColor="#FFFFFF" android:textSize="11sp" />
+            <Button android:id="@+id/btnAccReport" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:backgroundTint="#37474F" android:text="דיווח הפרה" android:textColor="#FFFFFF" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
