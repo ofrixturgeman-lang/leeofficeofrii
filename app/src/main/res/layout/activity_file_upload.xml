@@ -139,13 +139,21 @@
                 android:textStyle="bold" />
 
             <TextView
+                android:id="@+id/tvEmptyFiles"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:background="#F5F5F5"
                 android:padding="10dp"
-                android:text="✓ document.pdf - 08/10/2026"
-                android:textColor="#333333" />
+                android:text="טרם הועלו קבצים להדפסה"
+                android:textColor="#888888" />
+
+            <LinearLayout
+                android:id="@+id/filesListContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical" />
 
             <Button
                 android:id="@+id/btnContinuePrint"

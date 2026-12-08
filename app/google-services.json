@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275542409838",
+    "project_id": "lee-office-ofrii",
+    "storage_bucket": "lee-office-ofrii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275542409838:android:fbbf43e4573d5c6427dc7f",
+        "android_client_info": {
+          "package_name": "com.example.leeofficeofrii"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_MgYSECvpj0WLdCiFbyNAPYhLECGIaA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
